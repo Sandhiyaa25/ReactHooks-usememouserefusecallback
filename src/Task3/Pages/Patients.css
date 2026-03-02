@@ -1,0 +1,20 @@
+.patients { padding: 24px; }
+.patients h2 { margin-bottom: 16px; }
+.patient-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.patient-card button {
+  margin-left: auto;
+  padding: 6px 14px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

@@ -1,0 +1,12 @@
+.details { padding: 30px; max-width: 500px; margin: auto; }
+.details button {
+  padding: 8px 16px;
+  background: #0077cc;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  color:aliceblue;
+}
+.details h2 { margin-bottom: 12px; }
+.details p { font-size: 15px; margin: 8px 0; color: #444; }
