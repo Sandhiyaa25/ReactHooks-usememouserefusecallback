@@ -1,0 +1,76 @@
+.patient-card {
+  background: white;
+  border: 1.5px solid #e0eef7;
+  border-radius: 12px;
+  padding: 18px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.patient-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.patient-card.selected {
+  border-color: #1a7f5a;
+  background: #f0faf6;
+}
+
+.card-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a7f5a, #1a5a8f);
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-body h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: #1a2e44;
+}
+
+.card-body p {
+  margin: 3px 0;
+  font-size: 0.83rem;
+  color: #5a7a8a;
+}
+
+.card-body mark {
+  background: #ffe082;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.btn-select {
+  padding: 7px 20px;
+  border-radius: 7px;
+  border: 1.5px solid #1a7f5a;
+  background: white;
+  color: #1a7f5a;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-select.active {
+  background: #1a7f5a;
+  color: white;
+}
+
+.btn-select:hover {
+  background: #1a7f5a;
+  color: white;
+}

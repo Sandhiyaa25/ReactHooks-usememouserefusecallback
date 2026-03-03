@@ -11,8 +11,10 @@ function PerformanceTest() {
   const [data, setData] = useState([]);
   const [count, setCount] = useState(0);
 
-  fetchNormal();
-
+ fetchNormal();
+// useEffect(() => {
+//  setCount(count + 1);
+// }, [count]);
   
   useEffect(() => {
     console.log('useEffect Called'); 
@@ -26,7 +28,7 @@ function PerformanceTest() {
       <Navbar />
       <div className="perf">
         <h2>Performance Test</h2>
-        <p>Open Console (F12) to see the difference!</p>
+        <p>Difference!</p>
         <button onClick={() => setCount(c => c + 1)}>
           Re-render ({count}) — watch console
         </button>

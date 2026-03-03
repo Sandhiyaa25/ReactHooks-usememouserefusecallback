@@ -1,0 +1,122 @@
+.detail-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 16px 60px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1a2e44;
+}
+
+.back-btn {
+  background: none;
+  border: 1.5px solid #1a7f5a;
+  color: #1a7f5a;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 28px;
+  display: inline-block;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  background: #1a7f5a;
+  color: white;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: white;
+  border-radius: 16px;
+  padding: 28px 30px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  margin-bottom: 24px;
+}
+
+.detail-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a7f5a, #1a5a8f);
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.detail-header h1 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+  color: #1a2e44;
+}
+
+.badge {
+  background: #eaf7f0;
+  color: #1a7f5a;
+  border: 1px solid #b2dece;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.detail-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.detail-card h3 {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  color: #1a5a8f;
+  border-bottom: 1.5px solid #e8f4fd;
+  padding-bottom: 10px;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #8aa0b0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.value {
+  font-size: 0.92rem;
+  color: #1a2e44;
+  font-weight: 500;
+}
+
+.link {
+  color: #1a5a8f;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .detail-header { flex-direction: column; text-align: center; }
+  .detail-grid { grid-template-columns: 1fr; }
+}
